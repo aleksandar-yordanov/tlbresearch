@@ -1,0 +1,14 @@
+# relative_binary_path_from_/root/gem5/gem5-resources/src/gpu : dataset_path
+
+pannotia/bc/bin/bc.gem5:/workspace/1k_128k.gr
+pannotia/color/bin/color_max.gem5:/workspace/1k_128k.graph
+pannotia/pagerank/bin/pagerank_spmv.gem5:/workspace/1k_128k.gr
+pannotia/sssp/bin/sssp.gem5:/workspace/1k_128k.gr
+pannotia/mis/bin/mis_hip.gem5:/workspace/1k_128k.gr
+square/bin/square:NONE
+# Example of a non-Pannotia benchmark under gpu:
+# rodinia/some_bench/bin/foo.gem5:/root/gem5/some_input.dat
+#
+# Example of a bench with no dataset:
+# custom/mytool.gem5:NONE
+
